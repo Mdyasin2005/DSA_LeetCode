@@ -21,6 +21,7 @@ A collection of my LeetCode solutions, focusing on Data Structures and Algorithm
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0007-reverse-integer) |
 ## Recursion
 |  |
 | ------- |
