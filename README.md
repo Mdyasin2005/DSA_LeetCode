@@ -11,4 +11,16 @@ A collection of my LeetCode solutions, focusing on Data Structures and Algorithm
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
