@@ -8,6 +8,7 @@ A collection of my LeetCode solutions, focusing on Data Structures and Algorithm
 | ------- |
 | [0001-two-sum](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0011-container-with-most-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of my LeetCode solutions, focusing on Data Structures and Algorithm
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0011-container-with-most-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,4 +63,8 @@ A collection of my LeetCode solutions, focusing on Data Structures and Algorithm
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Mdyasin2005/DSA_LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
